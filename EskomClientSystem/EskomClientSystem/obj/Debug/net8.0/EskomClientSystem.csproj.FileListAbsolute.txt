@@ -1,0 +1,14 @@
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\bin\Debug\net8.0\EskomClientSystem.exe
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\bin\Debug\net8.0\EskomClientSystem.deps.json
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\bin\Debug\net8.0\EskomClientSystem.runtimeconfig.json
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\bin\Debug\net8.0\EskomClientSystem.dll
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\bin\Debug\net8.0\EskomClientSystem.pdb
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\EskomClientSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\EskomClientSystem.AssemblyInfoInputs.cache
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\EskomClientSystem.AssemblyInfo.cs
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\EskomClientSystem.csproj.CoreCompileInputs.cache
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\EskomClientSystem.dll
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\refint\EskomClientSystem.dll
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\EskomClientSystem.pdb
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\EskomClientSystem.genruntimeconfig.cache
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\Icetask3\EskomClientSystem\EskomClientSystem\obj\Debug\net8.0\ref\EskomClientSystem.dll
